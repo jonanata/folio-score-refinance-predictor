@@ -31,6 +31,3 @@ The project follows a structured analytical workflow from feature identification
 *   **Domain:** FinTech / Credit Scoring / Risk Management
 *   **Analysis:** Feature Engineering & Predictive Analytics
 
----
-*Developed by **JonaNata** | Specialized Financial Analytics Portfolio*
-
